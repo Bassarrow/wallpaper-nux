@@ -568,7 +568,7 @@ Pour les scènes du Workshop, tu dois posséder Wallpaper Engine sur Steam et av
 Télécharge le ZIP de la release ou du dépôt GitHub, extrais-le et ouvre un terminal dans le dossier contenant `install.sh`. Sinon, copie l'URL HTTPS du dépôt via GitHub et remplace le texte ci-dessous :
 
 ```bash
-git clone "COLLER_ICI_URL_DU_DEPOT" wallpaper-nux
+git clone "https://github.com/Bassarrow/wallpaper-nux" wallpaper-nux
 cd wallpaper-nux
 ```
 
