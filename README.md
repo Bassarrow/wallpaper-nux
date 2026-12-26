@@ -39,7 +39,7 @@ The correct Bazzite GNOME image should already be installed for your GPU. Consul
 Download the repository or release ZIP from GitHub, extract it, and open a terminal in the folder containing `install.sh`. Alternatively, copy the HTTPS clone URL from GitHub and replace the placeholder below:
 
 ```bash
-git clone "PASTE_REPOSITORY_URL_HERE" wallpaper-nux
+git clone "https://github.com/Bassarrow/wallpaper-nux" wallpaper-nux
 cd wallpaper-nux
 ```
 
